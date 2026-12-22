@@ -1,0 +1,25 @@
+{
+    "name": "Untitled",
+    "description": "",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "file1.blocks",
+        "file1.ts.txt"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "2.0.2",
+        "targetId": "spike"
+    },
+    "supportedTargets": [
+        "spike"
+    ],
+    "preferredEditor": "blocksprj"
+}

@@ -1,0 +1,8 @@
+makecode:
+  target: spike
+  platform: spike
+  home_url: https://github.com/Kikketer
+theme: jekyll-theme-slate
+include:
+  - assets
+  - README.md
